@@ -29,3 +29,9 @@ test('Test Menu-PANDAS', async ({ page }) => {
   await page.getByRole('link', { name: 'PANDAS', exact: true }).first().click();
   await expect(page).toHaveURL(/\/pandas\/default\.asp/);
 });
+
+test('Test Menu-RUST', async ({ page }) => {
+  await gotoHomepage(page);
+  await page.getByRole('link', { name: 'RUST', exact: true }).first().click();
+  await expect(page).toHaveURL(/rust/);
+});
