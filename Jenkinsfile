@@ -4,26 +4,26 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/zuhaibmushtaq/W3Schools_Automation_Playwright_JS'
+                git branch: 'main', url: 'https://github.com/zuhaibmubattaq/W3Schools_Automation_Playwright_JS'
             }
         }
 
         stage('Install Dependencies') {
             steps {
-                sh 'npm install'
+                bat 'npm install'
             }
         }
 
         stage('Run Tests') {
             steps {
-                sh 'npm test'
+                bat 'npm test'
             }
         }
 
-        stage('Publish Report') {
+        stage('Publibat Report') {
             steps {
-                sh 'npx allure generate allure-results --clean -o allure-report'
-                publishHTML([
+                bat 'npx allure generate allure-results --clean -o allure-report'
+                publibatHTML([
                     allowMissing: false,
                     alwaysLinkToLastBuild: true,
                     keepAll: true,
@@ -37,7 +37,7 @@ pipeline {
 
     post {   
         failure {
-            mail to: 'zuhaibmushtaq@gmail.com',
+            mail to: 'zuhaibmubattaq@gmail.com',
                  subject: "Tests Failed: ${env.JOB_NAME}",
                  body: "Check: ${env.BUILD_URL}"
         }
