@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
-
+require('dotenv').config()
 async function gotoHomepage(page) {
-  await page.goto('https://www.w3schools.com/', {
+  await page.goto(process.env.BASE_URL, {
     waitUntil: 'domcontentloaded',
     timeout: 60_000,
   });
@@ -70,7 +70,7 @@ test('Test TopMenu-SignInButton', async ({ page }) => {
   await page.locator("//div[@id='tnb-login-btn']//span[@class='button-text'][normalize-space()='Sign In']").click(),
   await page.locator("//button[@title='Google']//*[name()='svg']").click()]);
   await newTab.waitForLoadState();
-  await newTab.locator('#identifierId').fill('zuhaibmushtaq@gmail.com');
+  await newTab.locator('#identifierId').fill(process.env.USERNAME);
   await newTab.getByRole('button', {name: 'Next'}).click();
   //This is working fine. No need to follow from here.
 });

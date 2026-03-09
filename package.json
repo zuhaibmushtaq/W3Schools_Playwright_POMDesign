@@ -4,11 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    
-  "test": "npx playwright test",
-  "allure:generate": "npx allure generate allure-results --clean",
-  "allure:open": "npx allure open allure-report"
-
+    "test": "npx playwright test",
+    "allure:generate": "npx allure generate allure-results --clean",
+    "allure:open": "npx allure open allure-report"
   },
   "keywords": [],
   "author": "",
@@ -19,5 +17,8 @@
     "@types/node": "^25.3.5",
     "allure-commandline": "^2.37.0",
     "allure-playwright": "^3.6.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1"
   }
 }
