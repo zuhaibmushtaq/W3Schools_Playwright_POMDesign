@@ -3,6 +3,12 @@ pipeline {
 
     stages {
 
+        stage('Check .env') {
+            steps {
+                bat 'if not exist .env echo ERROR: .env file missing && exit 1'
+            }
+        }
+
         stage('Install Dependencies') {
             steps {
                 bat 'npm install'
