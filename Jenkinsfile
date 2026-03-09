@@ -1,9 +1,12 @@
 pipeline {
     agent any
 
+    stages {
+
         stage('Install Dependencies') {
             steps {
                 bat 'npm install'
+                bat 'npx playwright install --with-deps'
             }
         }
 
@@ -13,7 +16,7 @@ pipeline {
             }
         }
 
-        stage('Publibat Report') {
+        stage('Publish Report') {
             steps {
                 bat 'npx allure generate allure-results --clean -o allure-report'
                 publishHTML([
@@ -26,5 +29,15 @@ pipeline {
                 ])
             }
         }
+
     }
 
+    post {
+        success {
+            echo 'All tests passed! Report published.'
+        }
+        failure {
+            echo 'Build failed! Check the console output.'
+        }
+    }
+}
