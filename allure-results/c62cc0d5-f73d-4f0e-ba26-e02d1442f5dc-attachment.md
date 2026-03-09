@@ -1,0 +1,818 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - link "PHP Tutorial" [ref=e3] [cursor=pointer]:
+      - /url: https://www.w3schools.com/php/default.asp
+    - link "PHP Reference" [ref=e4] [cursor=pointer]:
+      - /url: https://www.w3schools.com/php/php_ref_overview.asp
+    - link "PHP Certificate" [ref=e5] [cursor=pointer]:
+      - /url: https://campus.w3schools.com/collections/certifications/products/php-certificate
+    - link "PHP Server" [ref=e6] [cursor=pointer]:
+      - /url: https://www.w3schools.com/php/php_server.asp
+    - link "PHP Compiler" [ref=e7] [cursor=pointer]:
+      - /url: https://www.w3schools.com/php/phptryit.asp?filename=tryphp_intro
+    - button "Search W3Schools" [ref=e8] [cursor=pointer]
+  - generic:
+    - generic [ref=e9]:
+      - link "Home link" [ref=e10] [cursor=pointer]:
+        - /url: https://www.w3schools.com
+        - generic [ref=e11]: 
+      - navigation [ref=e12]:
+        - button "Tutorials" [ref=e13] [cursor=pointer]:
+          - text: Tutorials
+          - generic [ref=e14]: 
+          - text: 
+        - button "References" [ref=e15] [cursor=pointer]:
+          - text: References
+          - generic [ref=e16]: 
+          - text: 
+        - button "Exercises" [ref=e17] [cursor=pointer]:
+          - text: Exercises
+          - generic [ref=e18]: 
+          - text: 
+        - button "Certificates" [ref=e19] [cursor=pointer]:
+          - text: Certificates
+          - generic [ref=e20]: 
+          - text: 
+      - text:  
+      - generic [ref=e22]:
+        - generic [ref=e23]: Search field
+        - textbox "Search field" [active] [ref=e24]:
+          - /placeholder: Search...
+          - text: PHP
+        - button "Button to search" [ref=e25] [cursor=pointer]:
+          - img [ref=e26]
+      - button "All our services" [ref=e29] [cursor=pointer]:
+        - img [ref=e30]
+      - generic [ref=e32]:
+        - button "Sign in to your account" [ref=e33] [cursor=pointer]: Sign In
+        - link "W3Schools Certificates" [ref=e34] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/course-catalog
+          - text: Get Certified
+        - link "Become a PLUS user and unlock powerful features" [ref=e35] [cursor=pointer]:
+          - /url: https://order.w3schools.com/plans
+          - text: Upgrade
+        - link "Contact us about W3Schools Academy for educational institutions" [ref=e36] [cursor=pointer]:
+          - /url: /academy/index.php
+          - text: Teachers
+        - link "Get Your Own Website With W3Schools Spaces" [ref=e37] [cursor=pointer]:
+          - /url: /spaces/index.php
+          - text: Spaces
+        - link "W3Schools Bootcamps" [ref=e38] [cursor=pointer]:
+          - /url: /bootcamp/index.php
+          - text: Bootcamps
+    - text:      
+    - generic:
+      - generic: 
+  - generic [ref=e42]:
+    - generic [ref=e43] [cursor=pointer]: ❯
+    - generic:
+      - generic: 
+    - link "HTML" [ref=e44] [cursor=pointer]:
+      - /url: /html/default.asp
+    - link "CSS" [ref=e45] [cursor=pointer]:
+      - /url: /css/default.asp
+    - link "JAVASCRIPT" [ref=e46] [cursor=pointer]:
+      - /url: /js/default.asp
+    - link "SQL" [ref=e47] [cursor=pointer]:
+      - /url: /sql/default.asp
+    - link "PYTHON" [ref=e48] [cursor=pointer]:
+      - /url: /python/default.asp
+    - link "JAVA" [ref=e49] [cursor=pointer]:
+      - /url: /java/default.asp
+    - link "PHP" [ref=e50] [cursor=pointer]:
+      - /url: /php/default.asp
+    - link "HOW TO" [ref=e51] [cursor=pointer]:
+      - /url: /howto/default.asp
+    - link "W3.CSS" [ref=e52] [cursor=pointer]:
+      - /url: /w3css/default.asp
+    - link "C" [ref=e53] [cursor=pointer]:
+      - /url: /c/index.php
+    - link "C++" [ref=e54] [cursor=pointer]:
+      - /url: /cpp/default.asp
+    - link "C#" [ref=e55] [cursor=pointer]:
+      - /url: /cs/index.php
+    - link "BOOTSTRAP" [ref=e56] [cursor=pointer]:
+      - /url: /bootstrap/bootstrap_ver.asp
+    - link "REACT" [ref=e57] [cursor=pointer]:
+      - /url: /react/default.asp
+    - link "MYSQL" [ref=e58] [cursor=pointer]:
+      - /url: /mysql/default.asp
+    - link "JQUERY" [ref=e59] [cursor=pointer]:
+      - /url: /jquery/default.asp
+    - link "EXCEL" [ref=e60] [cursor=pointer]:
+      - /url: /excel/index.php
+    - link "XML" [ref=e61] [cursor=pointer]:
+      - /url: /xml/default.asp
+    - link "DJANGO" [ref=e62] [cursor=pointer]:
+      - /url: /django/index.php
+    - link "NUMPY" [ref=e63] [cursor=pointer]:
+      - /url: /python/numpy/default.asp
+    - link "PANDAS" [ref=e64] [cursor=pointer]:
+      - /url: /python/pandas/default.asp
+    - link "NODEJS" [ref=e65] [cursor=pointer]:
+      - /url: /nodejs/default.asp
+    - link "DSA" [ref=e66] [cursor=pointer]:
+      - /url: /dsa/index.php
+    - link "TYPESCRIPT" [ref=e67] [cursor=pointer]:
+      - /url: /typescript/index.php
+    - link "ANGULAR" [ref=e68] [cursor=pointer]:
+      - /url: /angular/default.asp
+    - link "ANGULARJS" [ref=e69] [cursor=pointer]:
+      - /url: /angularjs/default.asp
+    - link "GIT" [ref=e70] [cursor=pointer]:
+      - /url: /git/default.asp
+    - link "POSTGRESQL" [ref=e71] [cursor=pointer]:
+      - /url: /postgresql/index.php
+    - link "MONGODB" [ref=e72] [cursor=pointer]:
+      - /url: /mongodb/index.php
+    - link "ASP" [ref=e73] [cursor=pointer]:
+      - /url: /asp/default.asp
+    - link "AI" [ref=e74] [cursor=pointer]:
+      - /url: /ai/default.asp
+    - link "R" [ref=e75] [cursor=pointer]:
+      - /url: /r/default.asp
+    - link "GO" [ref=e76] [cursor=pointer]:
+      - /url: /go/index.php
+    - link "KOTLIN" [ref=e77] [cursor=pointer]:
+      - /url: /kotlin/index.php
+    - link "SWIFT" [ref=e78] [cursor=pointer]:
+      - /url: /swift/default.asp
+    - link "SASS" [ref=e79] [cursor=pointer]:
+      - /url: /sass/default.asp
+    - link "VUE" [ref=e80] [cursor=pointer]:
+      - /url: /vue/index.php
+    - link "GEN AI" [ref=e81] [cursor=pointer]:
+      - /url: /gen_ai/index.php
+    - link "SCIPY" [ref=e82] [cursor=pointer]:
+      - /url: /python/scipy/index.php
+    - link "AWS" [ref=e83] [cursor=pointer]:
+      - /url: /aws/index.php
+    - link "CYBERSECURITY" [ref=e84] [cursor=pointer]:
+      - /url: /cybersecurity/index.php
+    - link "DATA SCIENCE" [ref=e85] [cursor=pointer]:
+      - /url: /datascience/default.asp
+    - link "INTRO TO PROGRAMMING" [ref=e86] [cursor=pointer]:
+      - /url: /programming/index.php
+    - link "INTRO TO HTML & CSS" [ref=e87] [cursor=pointer]:
+      - /url: /htmlcss/default.asp
+    - link "BASH" [ref=e88] [cursor=pointer]:
+      - /url: /bash/index.php
+    - link "RUST" [ref=e89] [cursor=pointer]:
+      - /url: /rust/index.php
+  - generic [ref=e94]:
+    - generic [ref=e96]:
+      - heading "Learn to Code" [level=1] [ref=e97]
+      - heading "With the world's largest web developer site." [level=3] [ref=e98]:  With the world's largest web developer site.
+      - generic [ref=e99]:
+        - textbox "Search our tutorials" [ref=e100]:
+          - /placeholder: Search our tutorials, e.g. HTML
+        - button "" [ref=e101] [cursor=pointer]:
+          - generic "Search our tutorials" [ref=e102]: 
+      - heading "Not Sure Where To Begin?" [level=4] [ref=e103]:
+        - link "Not Sure Where To Begin?" [ref=e104] [cursor=pointer]:
+          - /url: where_to_start.asp
+    - img [ref=e105]
+    - generic [ref=e107]:
+      - generic:
+        - generic [ref=e108]:
+          - heading "HTML" [level=1] [ref=e109]
+          - paragraph [ref=e110]: The language for building web pages
+          - link "Learn HTML" [ref=e111] [cursor=pointer]:
+            - /url: /html/default.asp
+          - link "Video Tutorial" [ref=e112] [cursor=pointer]:
+            - /url: https://www.w3schools.com/videos/index.php
+          - link "HTML Reference" [ref=e113] [cursor=pointer]:
+            - /url: /tags/default.asp
+          - link "Get Certified" [ref=e114] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/html-certificate
+        - generic [ref=e116]:
+          - heading "HTML Example:" [level=3] [ref=e117]
+          - generic [ref=e118]:
+            - text: <!DOCTYPE html>
+            - generic [ref=e119]: <html>
+            - generic [ref=e120]: <head>
+            - generic [ref=e121]: <title>
+            - text: HTML Tutorial
+            - generic [ref=e122]: </title>
+            - generic [ref=e123]: </head>
+            - generic [ref=e124]: <body>
+            - generic [ref=e125]: <h1>
+            - text: This is a heading
+            - generic [ref=e126]: </h1>
+            - generic [ref=e127]: <p>
+            - text: This is a paragraph.
+            - generic [ref=e128]: </p>
+            - generic [ref=e129]: </body>
+            - generic [ref=e130]: </html>
+          - link "Try it Yourself" [ref=e131] [cursor=pointer]:
+            - /url: /html/tryit.asp?filename=tryhtml_default_default
+    - generic [ref=e132]:
+      - generic:
+        - generic [ref=e133]:
+          - heading "CSS" [level=1] [ref=e134]
+          - paragraph [ref=e135]: The language for styling web pages
+          - link "Learn CSS" [ref=e136] [cursor=pointer]:
+            - /url: /css/default.asp
+          - link "CSS Reference" [ref=e137] [cursor=pointer]:
+            - /url: /cssref/index.php
+          - link "Get Certified" [ref=e138] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/css-certificate
+        - generic [ref=e140]:
+          - heading "CSS Example:" [level=3] [ref=e141]
+          - generic [ref=e143]:
+            - text: "body {"
+            - generic [ref=e144]:
+              - text: background-color
+              - generic [ref=e145]: ": lightblue;"
+            - text: "}"
+            - text: "h1 {"
+            - generic [ref=e146]:
+              - text: color
+              - generic [ref=e147]: ": white;"
+              - text: text-align
+              - generic [ref=e148]: ": center;"
+            - text: "}"
+            - text: "p {"
+            - generic [ref=e149]:
+              - text: font-family
+              - generic [ref=e150]: ": verdana;"
+            - text: "}"
+          - link "Try it Yourself" [ref=e151] [cursor=pointer]:
+            - /url: /css/tryit.asp?filename=trycss_default
+    - generic [ref=e152]:
+      - generic:
+        - generic [ref=e153]:
+          - heading "JavaScript" [level=1] [ref=e154]
+          - paragraph [ref=e155]: The language for programming web pages
+          - link "Learn JavaScript" [ref=e156] [cursor=pointer]:
+            - /url: /js/default.asp
+          - link "JavaScript Reference" [ref=e157] [cursor=pointer]:
+            - /url: /jsref/default.asp
+          - link "Get Certified" [ref=e158] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/javascript-certificate
+        - generic [ref=e160]:
+          - heading "JavaScript Example:" [level=3] [ref=e161]
+          - generic [ref=e163]:
+            - generic [ref=e164]:
+              - text: <button
+              - generic [ref=e165]: onclick="myFunction()"
+              - text: ">"
+            - text: Click Me!
+            - generic [ref=e166]: </button>
+            - generic [ref=e167]: <script>
+            - generic [ref=e168]:
+              - text: "function myFunction() {"
+              - text: let x = document.getElementById("demo");
+              - text: x.style.fontSize = "25px";
+              - text: x.style.color = "red";
+              - text: "}"
+            - generic [ref=e169]: </script>
+          - link "Try it Yourself" [ref=e170] [cursor=pointer]:
+            - /url: /js/tryit.asp?filename=tryjs_default
+    - generic [ref=e171]:
+      - generic:
+        - generic [ref=e172]:
+          - heading "Python" [level=1] [ref=e173]
+          - paragraph [ref=e174]: A popular programming language
+          - link "Learn Python" [ref=e175] [cursor=pointer]:
+            - /url: /python/default.asp
+          - link "Python Reference" [ref=e176] [cursor=pointer]:
+            - /url: /python/python_reference.asp
+          - link "Get Certified" [ref=e177] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/python-certificate
+        - generic [ref=e179]:
+          - heading "Python Example:" [level=3] [ref=e180]
+          - generic [ref=e182]:
+            - text: "if 5 > 2:"
+            - text: print("Five is greater than two!")
+          - link "Try it Yourself" [ref=e183] [cursor=pointer]:
+            - /url: /python/trypython.asp?filename=demo_indentation
+    - generic [ref=e184]:
+      - generic:
+        - generic [ref=e185]:
+          - heading "SQL" [level=1] [ref=e186]
+          - paragraph [ref=e187]: A language for accessing databases
+          - link "Learn SQL" [ref=e188] [cursor=pointer]:
+            - /url: /sql/default.asp
+          - link "SQL Reference" [ref=e189] [cursor=pointer]:
+            - /url: /sql/sql_ref_keywords.asp
+          - link "Get Certified" [ref=e190] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/certifications/products/sql-certificate
+        - generic [ref=e192]:
+          - heading "SQL Example:" [level=3] [ref=e193]
+          - generic [ref=e195]:
+            - text: SELECT * FROM Customers
+            - text: WHERE Country='Mexico';
+          - link "Try it Yourself" [ref=e196] [cursor=pointer]:
+            - /url: /sql/trysql.asp?filename=trysql_select_where
+    - generic [ref=e197]:
+      - generic:
+        - generic [ref=e199]:
+          - heading "PHP" [level=2] [ref=e200]
+          - heading "A web server programming language" [level=5] [ref=e202]
+          - link "Learn PHP" [ref=e203] [cursor=pointer]:
+            - /url: /php/default.asp
+        - generic [ref=e205]:
+          - heading "jQuery" [level=2] [ref=e206]
+          - heading "A JS library for developing web pages" [level=5] [ref=e208]
+          - link "Learn jQuery" [ref=e209] [cursor=pointer]:
+            - /url: /jquery/default.asp
+        - generic [ref=e211]:
+          - heading "Java" [level=2] [ref=e212]
+          - heading "A programming language" [level=5] [ref=e214]
+          - link "Learn Java" [ref=e215] [cursor=pointer]:
+            - /url: /java/default.asp
+        - generic [ref=e217]:
+          - heading "C++" [level=2] [ref=e218]
+          - heading "A programming language" [level=5] [ref=e220]
+          - link "Learn C++" [ref=e221] [cursor=pointer]:
+            - /url: /cpp/default.asp
+        - generic [ref=e223]:
+          - heading "W3.CSS" [level=2] [ref=e224]
+          - heading "A CSS framework for faster and better responsive web pages" [level=5] [ref=e226]
+          - link "Learn W3.CSS" [ref=e227] [cursor=pointer]:
+            - /url: /w3css/default.asp
+        - generic [ref=e229]:
+          - heading "Bootstrap" [level=2] [ref=e230]
+          - heading "A CSS framework for designing better web pages" [level=5] [ref=e232]
+          - link "Learn Bootstrap" [ref=e233] [cursor=pointer]:
+            - /url: /bootstrap/bootstrap_ver.asp
+    - generic [ref=e234]:
+      - generic:
+        - link "C" [ref=e236] [cursor=pointer]:
+          - /url: /c/index.php
+          - heading "C" [level=2] [ref=e238]
+        - link "C#" [ref=e240] [cursor=pointer]:
+          - /url: /cs/index.php
+          - heading "C#" [level=2] [ref=e242]
+        - link "R" [ref=e244] [cursor=pointer]:
+          - /url: /r/default.asp
+          - heading "R" [level=2] [ref=e246]
+        - link "Kotlin" [ref=e248] [cursor=pointer]:
+          - /url: /kotlin/index.php
+          - heading "Kotlin" [level=2] [ref=e250]
+        - link "Node.js" [ref=e252] [cursor=pointer]:
+          - /url: /nodejs/default.asp
+          - heading "Node.js" [level=2] [ref=e254]
+        - link "React" [ref=e256] [cursor=pointer]:
+          - /url: /react/default.asp
+          - heading "React" [level=2] [ref=e258]
+        - link "JSON" [ref=e260] [cursor=pointer]:
+          - /url: /js/js_json.asp
+          - heading "JSON" [level=2] [ref=e262]
+        - link "Vue" [ref=e264] [cursor=pointer]:
+          - /url: /vue/index.php
+          - heading "Vue" [level=2] [ref=e266]
+        - link "MySQL" [ref=e268] [cursor=pointer]:
+          - /url: /mysql/default.asp
+          - heading "MySQL" [level=2] [ref=e270]
+        - link "XML" [ref=e272] [cursor=pointer]:
+          - /url: /xml/default.asp
+          - heading "XML" [level=2] [ref=e274]
+        - link "Sass" [ref=e276] [cursor=pointer]:
+          - /url: /sass/default.asp
+          - heading "Sass" [level=2] [ref=e278]
+        - link "Icons" [ref=e280] [cursor=pointer]:
+          - /url: /icons/default.asp
+          - heading "Icons" [level=2] [ref=e282]
+        - link "RWD" [ref=e284] [cursor=pointer]:
+          - /url: /css/css_rwd_intro.asp
+          - heading "RWD" [level=2] [ref=e286]
+        - link "Graphics" [ref=e288] [cursor=pointer]:
+          - /url: /graphics/default.asp
+          - heading "Graphics" [level=2] [ref=e290]
+        - link "SVG" [ref=e292] [cursor=pointer]:
+          - /url: /graphics/svg_intro.asp
+          - heading "SVG" [level=2] [ref=e294]
+        - link "Canvas" [ref=e296] [cursor=pointer]:
+          - /url: /graphics/canvas_intro.asp
+          - heading "Canvas" [level=2] [ref=e298]
+        - link "Raspberry Pi" [ref=e300] [cursor=pointer]:
+          - /url: /nodejs/nodejs_raspberrypi.asp
+          - heading "Raspberry Pi" [level=2] [ref=e302]
+        - link "Cyber Security" [ref=e304] [cursor=pointer]:
+          - /url: /cybersecurity/index.php
+          - heading "Cyber Security" [level=2] [ref=e306]
+        - link "Colors" [ref=e308] [cursor=pointer]:
+          - /url: /colors/default.asp
+          - heading "Colors" [level=2] [ref=e310]
+        - link "Git" [ref=e312] [cursor=pointer]:
+          - /url: /git/default.asp
+          - heading "Git" [level=2] [ref=e314]
+        - link "Matplotlib" [ref=e316] [cursor=pointer]:
+          - /url: /python/matplotlib_intro.asp
+          - heading "Matplotlib" [level=2] [ref=e318]
+        - link "NumPy" [ref=e320] [cursor=pointer]:
+          - /url: /python/numpy/default.asp
+          - heading "NumPy" [level=2] [ref=e322]
+        - link "Pandas" [ref=e324] [cursor=pointer]:
+          - /url: /python/pandas/default.asp
+          - heading "Pandas" [level=2] [ref=e326]
+        - link "SciPy" [ref=e328] [cursor=pointer]:
+          - /url: /python/scipy/index.php
+          - heading "SciPy" [level=2] [ref=e330]
+        - link "ASP" [ref=e332] [cursor=pointer]:
+          - /url: /asp/default.asp
+          - heading "ASP" [level=2] [ref=e334]
+        - link "AngularJS" [ref=e336] [cursor=pointer]:
+          - /url: /angularjs/default.asp
+          - heading "AngularJS" [level=2] [ref=e338]
+        - link "AppML" [ref=e340] [cursor=pointer]:
+          - /url: /appml/default.asp
+          - heading "AppML" [level=2] [ref=e342]
+        - link "Go" [ref=e344] [cursor=pointer]:
+          - /url: /go/index.php
+          - heading "Go" [level=2] [ref=e346]
+        - link "TypeScript" [ref=e348] [cursor=pointer]:
+          - /url: /typescript/index.php
+          - heading "TypeScript" [level=2] [ref=e350]
+        - link "Django" [ref=e352] [cursor=pointer]:
+          - /url: /django/index.php
+          - heading "Django" [level=2] [ref=e354]
+        - link "MongoDB" [ref=e356] [cursor=pointer]:
+          - /url: /mongodb/index.php
+          - heading "MongoDB" [level=2] [ref=e358]
+        - link "Statistics" [ref=e360] [cursor=pointer]:
+          - /url: /statistics/index.php
+          - heading "Statistics" [level=2] [ref=e362]
+        - link "Data Science" [ref=e364] [cursor=pointer]:
+          - /url: /datascience/default.asp
+          - heading "Data Science" [level=2] [ref=e366]
+        - link "PostgreSQL" [ref=e368] [cursor=pointer]:
+          - /url: /postgresql/index.php
+          - heading "PostgreSQL" [level=2] [ref=e370]
+        - link "HowTo" [ref=e372] [cursor=pointer]:
+          - /url: /howto/default.asp
+          - heading "HowTo" [level=2] [ref=e374]
+        - link "Rust" [ref=e376] [cursor=pointer]:
+          - /url: /rust/index.php
+          - heading "Rust" [level=2] [ref=e378]
+        - link "Spaces" [ref=e380] [cursor=pointer]:
+          - /url: /spaces/index.php
+          - heading "Spaces" [level=2] [ref=e382]
+        - link "Typing Speed" [ref=e384] [cursor=pointer]:
+          - /url: /typingspeed/default.asp
+          - heading "Typing Speed" [level=2] [ref=e386]
+        - link "Excel" [ref=e388] [cursor=pointer]:
+          - /url: /excel/index.php
+          - heading "Excel" [level=2] [ref=e390]
+        - link "DSA - Data Structures and Algorithms" [ref=e392] [cursor=pointer]:
+          - /url: /dsa/index.php
+          - heading "DSA - Data Structures and Algorithms" [level=2] [ref=e394]
+        - link "Machine Learning" [ref=e396] [cursor=pointer]:
+          - /url: /python/python_ml_getting_started.asp
+          - heading "Machine Learning" [level=2] [ref=e398]
+        - link "Artificial Intelligence" [ref=e400] [cursor=pointer]:
+          - /url: /ai/default.asp
+          - heading "Artificial Intelligence" [level=2] [ref=e402]
+        - link "Introduction to Programming" [ref=e404] [cursor=pointer]:
+          - /url: /programming/index.php
+          - heading "Introduction to Programming" [level=2] [ref=e406]
+        - link "Bash" [ref=e408] [cursor=pointer]:
+          - /url: /bash/index.php
+          - heading "Bash" [level=2] [ref=e410]
+        - link "Swift" [ref=e412] [cursor=pointer]:
+          - /url: /swift/default.asp
+          - heading "Swift" [level=2] [ref=e414]
+        - link "Angular" [ref=e416] [cursor=pointer]:
+          - /url: /angular/default.asp
+          - heading "Angular" [level=2] [ref=e418]
+    - generic [ref=e420]:
+      - heading "Log in / Sign Up" [level=1] [ref=e421]
+      - heading "Create an account to track your progress, get your own website, and get access to more features and learning materials:" [level=4] [ref=e422]:
+        - text: Create an account to track your progress, get your own website,
+        - text: "and get access to more features and learning materials:"
+      - generic:
+        - img "Log in"
+      - paragraph [ref=e423]:
+        - link "Sign Up" [ref=e424] [cursor=pointer]:
+          - /url: https://profile.w3schools.com/sign-up?redirect_url=https%3A%2F%2Fwww.w3schools.com%2F
+    - generic [ref=e426]:
+      - heading "Code Editor" [level=1] [ref=e427]
+      - heading "With our online code editor, you can edit code and view the result in your browser" [level=4] [ref=e428]
+      - generic [ref=e429]:
+        - textbox "w3schools.com/tryit" [disabled] [ref=e436]: www.w3schools.com/tryit/
+        - generic [ref=e437]:
+          - button "Frontend" [ref=e438] [cursor=pointer]
+          - button "Backend" [ref=e439] [cursor=pointer]
+        - generic:
+          - generic:
+            - img "Frontend Code Editor"
+      - link "Try Frontend Editor (HTML/CSS/JS)" [ref=e440] [cursor=pointer]:
+        - /url: /tryit/tryit.asp?filename=tryhtml_hello
+      - link "Try Backend Editor (Python/PHP/Java/C..)" [ref=e441] [cursor=pointer]:
+        - /url: /tryit/trycompiler.asp?filename=demo_python
+    - generic [ref=e443]:
+      - heading "W3Schools Spaces" [level=1] [ref=e444]
+      - heading "If you want to create your own website, check out W3Schools Spaces." [level=3] [ref=e445]:
+        - text: If you want to create your own website, check out
+        - link "W3Schools Spaces" [ref=e446] [cursor=pointer]:
+          - /url: /spaces/index.php
+        - text: .
+      - heading "No installation required - just open your browser and start coding:" [level=5] [ref=e447]
+      - img "Dynamic Spaces" [ref=e450]
+      - link "Learn More" [ref=e451] [cursor=pointer]:
+        - /url: /spaces/index.php
+    - generic [ref=e452]:
+      - heading "Become a Plus User" [level=1] [ref=e453]
+      - heading "And unlock powerful features:" [level=3] [ref=e454]
+      - list [ref=e456]:
+        - listitem [ref=e457]:
+          - img "Checkmark" [ref=e458]
+          - text: Browse W3Schools
+          - strong [ref=e459]: without ads
+        - listitem [ref=e460]:
+          - img "Checkmark" [ref=e461]
+          - text: Build and host Websites
+        - listitem [ref=e462]:
+          - img "Checkmark" [ref=e463]
+          - text: Unlimited challenges
+        - listitem [ref=e464]:
+          - img "Checkmark" [ref=e465]
+          - text: Unlimited practice tests
+        - listitem [ref=e466]:
+          - img "Checkmark" [ref=e467]
+          - text: Get extra credits
+        - listitem [ref=e468]:
+          - img "Checkmark" [ref=e469]
+          - text: Priority support
+      - link "Learn More" [ref=e470] [cursor=pointer]:
+        - /url: https://order.w3schools.com/plans
+    - separator [ref=e471]
+    - generic [ref=e472]:
+      - generic:
+        - generic [ref=e473]:
+          - heading "For Teachers" [level=1] [ref=e474]
+          - paragraph [ref=e475]: "Streamline your teaching:"
+          - list [ref=e477]:
+            - listitem [ref=e478]:
+              - img "Checkmark" [ref=e479]
+              - text: Manage your classroom
+            - listitem [ref=e480]:
+              - img "Checkmark" [ref=e481]
+              - text: Ready-to-use learning materials
+            - listitem [ref=e482]:
+              - img "Checkmark" [ref=e483]
+              - text: Customize study plans
+            - listitem [ref=e484]:
+              - img "Checkmark" [ref=e485]
+              - text: Track student progress
+            - listitem [ref=e486]:
+              - img "Checkmark" [ref=e487]
+              - text: Interactive coding challenges
+          - link "Learn More" [ref=e488] [cursor=pointer]:
+            - /url: /academy/index.php
+        - link "Classroom" [ref=e490] [cursor=pointer]:
+          - /url: /academy/index.php
+          - generic [ref=e491]:
+            - img "Classroom"
+    - generic [ref=e493]:
+      - heading "Color Picker" [level=1] [ref=e494]
+      - heading "W3Schools' famous color picker:" [level=4] [ref=e495]
+      - link "Colorpicker" [ref=e496] [cursor=pointer]:
+        - /url: /colors/colors_picker.asp
+        - img "Colorpicker" [ref=e498]
+    - generic [ref=e500]:
+      - heading "Code Game" [level=1] [ref=e501]
+      - heading "Help the Lynx collect pine cones!" [level=2] [ref=e502]
+      - link "Code Game":
+        - /url: /codegame/index.html
+        - generic:
+          - img "Code Game"
+      - paragraph [ref=e503]:
+        - link "Play Game" [ref=e504] [cursor=pointer]:
+          - /url: /codegame/index.html
+    - generic [ref=e505]:
+      - heading "Exercises and Quizzes" [level=2] [ref=e506]
+      - heading "Test your skills!" [level=4] [ref=e507]
+      - generic [ref=e508]:
+        - paragraph [ref=e510]:
+          - link "Exercises" [ref=e511] [cursor=pointer]:
+            - /url: /exercises/index.php
+        - paragraph [ref=e513]:
+          - link "Quizzes" [ref=e514] [cursor=pointer]:
+            - /url: /quiztest/default.asp
+    - generic [ref=e515]:
+      - heading "Web Templates" [level=1] [ref=e516]
+      - heading "Browse our selection of free responsive HTML Templates" [level=4] [ref=e517]:
+        - text: Browse our selection of
+        - strong [ref=e518]: free
+        - text: responsive HTML Templates
+      - link "W3.CSS Templates" [ref=e520] [cursor=pointer]:
+        - /url: /w3css/w3css_templates.asp
+        - generic [ref=e521]:
+          - img "W3.CSS Templates"
+      - paragraph [ref=e522]:
+        - link "Browse Templates" [ref=e523] [cursor=pointer]:
+          - /url: /w3css/w3css_templates.asp
+    - generic [ref=e525]:
+      - heading "Kickstart your career" [level=2] [ref=e526]
+      - paragraph [ref=e527]: Get certified by completing a course
+      - link "Get started" [ref=e528] [cursor=pointer]:
+        - /url: https://campus.w3schools.com/collections/course-catalog
+      - img [ref=e529]
+      - img [ref=e532]:
+        - generic [ref=e534]: w
+        - generic [ref=e535]: "3"
+        - generic [ref=e536]: s
+        - generic [ref=e537]: c
+        - generic [ref=e538]: h
+        - generic [ref=e539]: o
+        - generic [ref=e540]: o
+        - generic [ref=e541]: l
+        - generic [ref=e542]: s
+        - generic [ref=e543]: C
+        - generic [ref=e544]: E
+        - generic [ref=e545]: R
+        - generic [ref=e546]: T
+        - generic [ref=e547]: I
+        - generic [ref=e548]: F
+        - generic [ref=e549]: I
+        - generic [ref=e550]: E
+        - generic [ref=e551]: D
+        - generic [ref=e552]: .
+        - generic [ref=e553]: "2"
+        - generic [ref=e554]: "0"
+        - generic [ref=e555]: "2"
+        - generic [ref=e556]: "5"
+    - generic [ref=e559]:
+      - heading "How To Section" [level=2] [ref=e560]
+      - heading "Code snippets for HTML, CSS and JavaScript" [level=4] [ref=e561]
+      - heading "For example, how to create a slideshow:" [level=6] [ref=e562]
+      - generic [ref=e563]:
+        - textbox "Select template" [disabled] [ref=e570]: www.w3schools.com/howto/
+        - iframe [ref=e571]:
+          - generic [ref=f2e2]:
+            - generic [ref=f2e3]:
+              - generic [ref=f2e4]: 1 / 3
+              - img [ref=f2e5]
+              - generic [ref=f2e6]: Caption Text
+            - generic [ref=f2e7] [cursor=pointer]: ❮
+            - generic [ref=f2e8] [cursor=pointer]: ❯
+      - link "Learn How To" [ref=e573] [cursor=pointer]:
+        - /url: /howto/default.asp
+  - generic [ref=e577]:
+    - generic [ref=e578]:
+      - link "W3Schools.com" [ref=e580] [cursor=pointer]:
+        - /url: //www.w3schools.com
+        - generic [ref=e581]: 
+      - link "PLUS" [ref=e583] [cursor=pointer]:
+        - /url: https://order.w3schools.com/plans
+      - link "SPACES" [ref=e585] [cursor=pointer]:
+        - /url: /spaces/index.php
+      - link "GET CERTIFIED" [ref=e587] [cursor=pointer]:
+        - /url: https://campus.w3schools.com/collections/certifications
+      - link "FOR TEACHERS" [ref=e589] [cursor=pointer]:
+        - /url: /academy/index.php
+      - link "BOOTCAMPS" [ref=e591] [cursor=pointer]:
+        - /url: /bootcamp/index.php
+      - link "CONTACT US" [ref=e593] [cursor=pointer]:
+        - /url: javascript:void(0);
+    - generic [ref=e594]:
+      - generic [ref=e595]:
+        - heading "Top Tutorials" [level=5] [ref=e596]
+        - link "HTML Tutorial" [ref=e597] [cursor=pointer]:
+          - /url: /html/default.asp
+        - link "CSS Tutorial" [ref=e598] [cursor=pointer]:
+          - /url: /css/default.asp
+        - link "JavaScript Tutorial" [ref=e599] [cursor=pointer]:
+          - /url: /js/default.asp
+        - link "How To Tutorial" [ref=e600] [cursor=pointer]:
+          - /url: /howto/default.asp
+        - link "SQL Tutorial" [ref=e601] [cursor=pointer]:
+          - /url: /sql/default.asp
+        - link "Python Tutorial" [ref=e602] [cursor=pointer]:
+          - /url: /python/default.asp
+        - link "W3.CSS Tutorial" [ref=e603] [cursor=pointer]:
+          - /url: /w3css/default.asp
+        - link "Bootstrap Tutorial" [ref=e604] [cursor=pointer]:
+          - /url: /bootstrap/bootstrap_ver.asp
+        - link "PHP Tutorial" [ref=e605] [cursor=pointer]:
+          - /url: /php/default.asp
+        - link "Java Tutorial" [ref=e606] [cursor=pointer]:
+          - /url: /java/default.asp
+        - link "C++ Tutorial" [ref=e607] [cursor=pointer]:
+          - /url: /cpp/default.asp
+        - link "jQuery Tutorial" [ref=e608] [cursor=pointer]:
+          - /url: /jquery/default.asp
+      - generic [ref=e609]:
+        - heading "Top References" [level=5] [ref=e610]
+        - link "HTML Reference" [ref=e611] [cursor=pointer]:
+          - /url: /tags/default.asp
+        - link "CSS Reference" [ref=e612] [cursor=pointer]:
+          - /url: /cssref/index.php
+        - link "JavaScript Reference" [ref=e613] [cursor=pointer]:
+          - /url: /jsref/default.asp
+        - link "SQL Reference" [ref=e614] [cursor=pointer]:
+          - /url: /sql/sql_ref_keywords.asp
+        - link "Python Reference" [ref=e615] [cursor=pointer]:
+          - /url: /python/python_reference.asp
+        - link "W3.CSS Reference" [ref=e616] [cursor=pointer]:
+          - /url: /w3css/w3css_references.asp
+        - link "Bootstrap Reference" [ref=e617] [cursor=pointer]:
+          - /url: /bootstrap/bootstrap_ref_all_classes.asp
+        - link "PHP Reference" [ref=e618] [cursor=pointer]:
+          - /url: /php/php_ref_overview.asp
+        - link "HTML Colors" [ref=e619] [cursor=pointer]:
+          - /url: /colors/colors_names.asp
+        - link "Java Reference" [ref=e620] [cursor=pointer]:
+          - /url: /java/java_ref_keywords.asp
+        - link "AngularJS Reference" [ref=e621] [cursor=pointer]:
+          - /url: /angularjs/angularjs_ref_directives.asp
+        - link "jQuery Reference" [ref=e622] [cursor=pointer]:
+          - /url: /jquery/jquery_ref_overview.asp
+      - generic [ref=e623]:
+        - heading "Top Examples" [level=5] [ref=e624]
+        - link "HTML Examples" [ref=e625] [cursor=pointer]:
+          - /url: /html/html_examples.asp
+        - link "CSS Examples" [ref=e626] [cursor=pointer]:
+          - /url: /css/css_examples.asp
+        - link "JavaScript Examples" [ref=e627] [cursor=pointer]:
+          - /url: /js/js_examples.asp
+        - link "How To Examples" [ref=e628] [cursor=pointer]:
+          - /url: /howto/default.asp
+        - link "SQL Examples" [ref=e629] [cursor=pointer]:
+          - /url: /sql/sql_examples.asp
+        - link "Python Examples" [ref=e630] [cursor=pointer]:
+          - /url: /python/python_examples.asp
+        - link "W3.CSS Examples" [ref=e631] [cursor=pointer]:
+          - /url: /w3css/w3css_examples.asp
+        - link "Bootstrap Examples" [ref=e632] [cursor=pointer]:
+          - /url: /bootstrap/bootstrap_examples.asp
+        - link "PHP Examples" [ref=e633] [cursor=pointer]:
+          - /url: /php/php_examples.asp
+        - link "Java Examples" [ref=e634] [cursor=pointer]:
+          - /url: /java/java_examples.asp
+        - link "XML Examples" [ref=e635] [cursor=pointer]:
+          - /url: /xml/xml_examples.asp
+        - link "jQuery Examples" [ref=e636] [cursor=pointer]:
+          - /url: /jquery/jquery_examples.asp
+      - generic [ref=e637]:
+        - link "Get Certified" [ref=e638] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/course-catalog
+          - heading "Get Certified" [level=5] [ref=e639]
+        - link "HTML Certificate" [ref=e640] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/html-certificate
+        - link "CSS Certificate" [ref=e641] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/css-certificate
+        - link "JavaScript Certificate" [ref=e642] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/javascript-certificate
+        - link "Front End Certificate" [ref=e643] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/front-end-certificate
+        - link "SQL Certificate" [ref=e644] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/sql-certificate
+        - link "Python Certificate" [ref=e645] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/python-certificate
+        - link "PHP Certificate" [ref=e646] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/php-certificate
+        - link "jQuery Certificate" [ref=e647] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/jquery-certificate
+        - link "Java Certificate" [ref=e648] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/java-certificate
+        - link "C++ Certificate" [ref=e649] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/c-certificate
+        - link "C# Certificate" [ref=e650] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/c-certificate-1
+        - link "XML Certificate" [ref=e651] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/xml-certificate
+    - generic [ref=e652]:
+      - link "" [ref=e653] [cursor=pointer]:
+        - /url: https://www.youtube.com/@w3schools
+        - generic [ref=e654]: 
+      - link "" [ref=e655] [cursor=pointer]:
+        - /url: https://www.linkedin.com/company/w3schools.com/
+        - generic [ref=e656]: 
+      - link "" [ref=e657] [cursor=pointer]:
+        - /url: https://discord.com/invite/w3schools
+        - generic [ref=e658]: 
+      - link "" [ref=e659] [cursor=pointer]:
+        - /url: https://www.facebook.com/w3schoolscom/
+        - generic [ref=e660]: 
+      - link "" [ref=e661] [cursor=pointer]:
+        - /url: https://www.instagram.com/w3schools.com_official/
+        - generic [ref=e662]: 
+      - link "FORUM" [ref=e663] [cursor=pointer]:
+        - /url: /forum/index.php
+      - link "ABOUT" [ref=e664] [cursor=pointer]:
+        - /url: /about/default.asp
+      - link "ACADEMY" [ref=e665] [cursor=pointer]:
+        - /url: /academy/index.php
+    - generic [ref=e666]:
+      - text: W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning. Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness of all content. While using W3Schools, you agree to have read and accepted our
+      - link "terms of use" [ref=e667] [cursor=pointer]:
+        - /url: /about/about_copyright.asp
+      - text: ", cookies and"
+      - link "privacy policy" [ref=e668] [cursor=pointer]:
+        - /url: /about/about_privacy.asp
+      - text: .
+      - link "Copyright 1999-2026" [ref=e669] [cursor=pointer]:
+        - /url: /about/about_copyright.asp
+      - text: by Refsnes Data. All Rights Reserved.
+      - link "W3Schools is Powered by W3.CSS" [ref=e670] [cursor=pointer]:
+        - /url: //www.w3schools.com/w3css/default.asp
+      - text: .
+  - text: "-->"
+```

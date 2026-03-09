@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1009","Test TopMenu-Tutorials","chromium","2026-03-07","passed","2026-03-07","","w3_homepage.spec.js","",""
+"","4507","Test Menu-BOOTSTRAP","chromium","2026-03-07","passed","2026-03-07","","w3_homepage.spec.js","",""
+"","1122","Test Homepage Load","chromium","2026-03-07","passed","2026-03-07","","w3_homepage.spec.js","",""
+"","1523","Test Menu-PANDAS","chromium","2026-03-07","passed","2026-03-07","","w3_homepage.spec.js","",""
+"","1817","Test Menu-RUST","chromium","2026-03-07","passed","2026-03-07","","w3_homepage.spec.js","",""
+"","2424","Test Menu-HTML","chromium","2026-03-07","passed","2026-03-07","","w3_homepage.spec.js","",""
