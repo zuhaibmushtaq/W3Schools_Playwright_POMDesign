@@ -64,7 +64,7 @@ test('Test TopMenu-GetCertified', async ({ page }) => {
 });
 
 
-test.only('Test TopMenu-SignInButton', async ({ page }) => {
+test('Test TopMenu-SignInButton', async ({ page }) => {
   await gotoHomepage(page);
   const [newTab] = await Promise.all([page.context().waitForEvent('page'),
   await page.locator("//div[@id='tnb-login-btn']//span[@class='button-text'][normalize-space()='Sign In']").click(),
