@@ -1,0 +1,837 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic:
+    - generic [ref=e2]:
+      - link "Home link" [ref=e3] [cursor=pointer]:
+        - /url: https://www.w3schools.com
+        - generic [ref=e4]: 
+      - navigation [ref=e5]:
+        - button "Tutorials" [ref=e6] [cursor=pointer]:
+          - text: Tutorials
+          - generic [ref=e7]: 
+          - text: 
+        - button "References" [ref=e8] [cursor=pointer]:
+          - text: References
+          - generic [ref=e9]: 
+          - text: 
+        - button "Exercises" [ref=e10] [cursor=pointer]:
+          - text: Exercises
+          - generic [ref=e11]: 
+          - text: 
+        - button "Certificates" [ref=e12] [cursor=pointer]:
+          - text: Certificates
+          - generic [ref=e13]: 
+          - text: 
+      - text:  
+      - generic [ref=e15]:
+        - generic [ref=e16]: Search field
+        - textbox "Search field" [ref=e17]:
+          - /placeholder: Search...
+        - button "Button to search" [ref=e18] [cursor=pointer]:
+          - img [ref=e19]
+      - button "All our services" [ref=e22] [cursor=pointer]:
+        - img [ref=e23]
+      - generic [ref=e25]:
+        - button "Sign in to your account" [ref=e26] [cursor=pointer]: Sign In
+        - link "W3Schools Certificates" [ref=e27] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/course-catalog
+          - text: Get Certified
+        - link "Become a PLUS user and unlock powerful features" [ref=e28] [cursor=pointer]:
+          - /url: https://order.w3schools.com/plans
+          - text: Upgrade
+        - link "Contact us about W3Schools Academy for educational institutions" [ref=e29] [cursor=pointer]:
+          - /url: /academy/index.php
+          - text: Teachers
+        - link "Get Your Own Website With W3Schools Spaces" [ref=e30] [cursor=pointer]:
+          - /url: /spaces/index.php
+          - text: Spaces
+        - link "W3Schools Bootcamps" [ref=e31] [cursor=pointer]:
+          - /url: /bootcamp/index.php
+          - text: Bootcamps
+    - text:      
+    - generic:
+      - generic: 
+  - generic [ref=e35]:
+    - generic [ref=e36] [cursor=pointer]: ❯
+    - generic:
+      - generic: 
+    - link "HTML" [ref=e37] [cursor=pointer]:
+      - /url: /html/default.asp
+    - link "CSS" [ref=e38] [cursor=pointer]:
+      - /url: /css/default.asp
+    - link "JAVASCRIPT" [ref=e39] [cursor=pointer]:
+      - /url: /js/default.asp
+    - link "SQL" [ref=e40] [cursor=pointer]:
+      - /url: /sql/default.asp
+    - link "PYTHON" [ref=e41] [cursor=pointer]:
+      - /url: /python/default.asp
+    - link "JAVA" [ref=e42] [cursor=pointer]:
+      - /url: /java/default.asp
+    - link "PHP" [ref=e43] [cursor=pointer]:
+      - /url: /php/default.asp
+    - link "HOW TO" [ref=e44] [cursor=pointer]:
+      - /url: /howto/default.asp
+    - link "W3.CSS" [ref=e45] [cursor=pointer]:
+      - /url: /w3css/default.asp
+    - link "C" [ref=e46] [cursor=pointer]:
+      - /url: /c/index.php
+    - link "C++" [ref=e47] [cursor=pointer]:
+      - /url: /cpp/default.asp
+    - link "C#" [ref=e48] [cursor=pointer]:
+      - /url: /cs/index.php
+    - link "BOOTSTRAP" [ref=e49] [cursor=pointer]:
+      - /url: /bootstrap/bootstrap_ver.asp
+    - link "REACT" [ref=e50] [cursor=pointer]:
+      - /url: /react/default.asp
+    - link "MYSQL" [ref=e51] [cursor=pointer]:
+      - /url: /mysql/default.asp
+    - link "JQUERY" [ref=e52] [cursor=pointer]:
+      - /url: /jquery/default.asp
+    - link "EXCEL" [ref=e53] [cursor=pointer]:
+      - /url: /excel/index.php
+    - link "XML" [ref=e54] [cursor=pointer]:
+      - /url: /xml/default.asp
+    - link "DJANGO" [ref=e55] [cursor=pointer]:
+      - /url: /django/index.php
+    - link "NUMPY" [ref=e56] [cursor=pointer]:
+      - /url: /python/numpy/default.asp
+    - link "PANDAS" [ref=e57] [cursor=pointer]:
+      - /url: /python/pandas/default.asp
+    - link "NODEJS" [ref=e58] [cursor=pointer]:
+      - /url: /nodejs/default.asp
+    - link "DSA" [ref=e59] [cursor=pointer]:
+      - /url: /dsa/index.php
+    - link "TYPESCRIPT" [ref=e60] [cursor=pointer]:
+      - /url: /typescript/index.php
+    - link "ANGULAR" [ref=e61] [cursor=pointer]:
+      - /url: /angular/default.asp
+    - link "ANGULARJS" [ref=e62] [cursor=pointer]:
+      - /url: /angularjs/default.asp
+    - link "GIT" [ref=e63] [cursor=pointer]:
+      - /url: /git/default.asp
+    - link "POSTGRESQL" [ref=e64] [cursor=pointer]:
+      - /url: /postgresql/index.php
+    - link "MONGODB" [ref=e65] [cursor=pointer]:
+      - /url: /mongodb/index.php
+    - link "ASP" [ref=e66] [cursor=pointer]:
+      - /url: /asp/default.asp
+    - link "AI" [ref=e67] [cursor=pointer]:
+      - /url: /ai/default.asp
+    - link "R" [ref=e68] [cursor=pointer]:
+      - /url: /r/default.asp
+    - link "GO" [ref=e69] [cursor=pointer]:
+      - /url: /go/index.php
+    - link "KOTLIN" [ref=e70] [cursor=pointer]:
+      - /url: /kotlin/index.php
+    - link "SWIFT" [ref=e71] [cursor=pointer]:
+      - /url: /swift/default.asp
+    - link "SASS" [ref=e72] [cursor=pointer]:
+      - /url: /sass/default.asp
+    - link "VUE" [ref=e73] [cursor=pointer]:
+      - /url: /vue/index.php
+    - link "GEN AI" [ref=e74] [cursor=pointer]:
+      - /url: /gen_ai/index.php
+    - link "SCIPY" [ref=e75] [cursor=pointer]:
+      - /url: /python/scipy/index.php
+    - link "AWS" [ref=e76] [cursor=pointer]:
+      - /url: /aws/index.php
+    - link "CYBERSECURITY" [ref=e77] [cursor=pointer]:
+      - /url: /cybersecurity/index.php
+    - link "DATA SCIENCE" [ref=e78] [cursor=pointer]:
+      - /url: /datascience/default.asp
+    - link "INTRO TO PROGRAMMING" [ref=e79] [cursor=pointer]:
+      - /url: /programming/index.php
+    - link "INTRO TO HTML & CSS" [ref=e80] [cursor=pointer]:
+      - /url: /htmlcss/default.asp
+    - link "BASH" [ref=e81] [cursor=pointer]:
+      - /url: /bash/index.php
+    - link "RUST" [ref=e82] [cursor=pointer]:
+      - /url: /rust/index.php
+    - link "TOOLS" [ref=e83] [cursor=pointer]:
+      - /url: /tools/index.php
+  - generic [ref=e85]:
+    - generic [ref=e88]:
+      - heading "HTML Tutorial" [level=2] [ref=e89]
+      - link "HTML HOME" [ref=e90] [cursor=pointer]:
+        - /url: default.asp
+      - link "HTML Introduction" [ref=e91] [cursor=pointer]:
+        - /url: html_intro.asp
+      - link "HTML Editors" [ref=e92] [cursor=pointer]:
+        - /url: html_editors.asp
+      - link "HTML Basic " [ref=e93] [cursor=pointer]:
+        - /url: html_basic.asp
+        - text: HTML Basic
+        - generic: 
+      - link "HTML Elements " [ref=e94] [cursor=pointer]:
+        - /url: html_elements.asp
+        - text: HTML Elements
+        - generic: 
+      - link "HTML Attributes " [ref=e95] [cursor=pointer]:
+        - /url: html_attributes.asp
+        - text: HTML Attributes
+        - generic: 
+      - link "HTML Headings " [ref=e96] [cursor=pointer]:
+        - /url: html_headings.asp
+        - text: HTML Headings
+        - generic: 
+      - link "HTML Paragraphs " [ref=e97] [cursor=pointer]:
+        - /url: html_paragraphs.asp
+        - text: HTML Paragraphs
+        - generic: 
+      - link "HTML Styles " [ref=e98] [cursor=pointer]:
+        - /url: html_styles.asp
+        - text: HTML Styles
+        - generic: 
+      - link "HTML Formatting " [ref=e99] [cursor=pointer]:
+        - /url: html_formatting.asp
+        - text: HTML Formatting
+        - generic: 
+      - link "HTML Quotations " [ref=e100] [cursor=pointer]:
+        - /url: html_quotation_elements.asp
+        - text: HTML Quotations
+        - generic: 
+      - link "HTML Comments " [ref=e101] [cursor=pointer]:
+        - /url: html_comments.asp
+        - text: HTML Comments
+        - generic: 
+      - link "HTML Colors " [ref=e102] [cursor=pointer]:
+        - /url: html_colors.asp
+        - text: HTML Colors
+        - generic: 
+      - link "HTML CSS " [ref=e103] [cursor=pointer]:
+        - /url: html_css.asp
+        - text: HTML CSS
+        - generic: 
+      - link "HTML Links " [ref=e104] [cursor=pointer]:
+        - /url: html_links.asp
+        - text: HTML Links
+        - generic: 
+      - link "HTML Images " [ref=e105] [cursor=pointer]:
+        - /url: html_images.asp
+        - text: HTML Images
+        - generic: 
+      - link "HTML Favicon" [ref=e106] [cursor=pointer]:
+        - /url: html_favicon.asp
+      - link "HTML Page Title" [ref=e107] [cursor=pointer]:
+        - /url: html_page_title.asp
+      - link "HTML Tables " [ref=e108] [cursor=pointer]:
+        - /url: html_tables.asp
+        - text: HTML Tables
+        - generic: 
+      - link "HTML Lists " [ref=e109] [cursor=pointer]:
+        - /url: html_lists.asp
+        - text: HTML Lists
+        - generic: 
+      - link "HTML Block & Inline " [ref=e110] [cursor=pointer]:
+        - /url: html_blocks.asp
+        - text: HTML Block & Inline
+        - generic: 
+      - link "HTML Div " [ref=e111] [cursor=pointer]:
+        - /url: html_div.asp
+        - text: HTML Div
+        - generic: 
+      - link "HTML Classes " [ref=e112] [cursor=pointer]:
+        - /url: html_classes.asp
+        - text: HTML Classes
+        - generic: 
+      - link "HTML Id " [ref=e113] [cursor=pointer]:
+        - /url: html_id.asp
+        - text: HTML Id
+        - generic: 
+      - link "HTML Buttons " [ref=e114] [cursor=pointer]:
+        - /url: html_buttons.asp
+        - text: HTML Buttons
+        - generic: 
+      - link "HTML Iframes " [ref=e115] [cursor=pointer]:
+        - /url: html_iframe.asp
+        - text: HTML Iframes
+        - generic: 
+      - link "HTML JavaScript " [ref=e116] [cursor=pointer]:
+        - /url: html_scripts.asp
+        - text: HTML JavaScript
+        - generic: 
+      - link "HTML File Paths " [ref=e117] [cursor=pointer]:
+        - /url: html_filepaths.asp
+        - text: HTML File Paths
+        - generic: 
+      - link "HTML Head " [ref=e118] [cursor=pointer]:
+        - /url: html_head.asp
+        - text: HTML Head
+        - generic: 
+      - link "HTML Layout " [ref=e119] [cursor=pointer]:
+        - /url: html_layout.asp
+        - text: HTML Layout
+        - generic: 
+      - link "HTML Responsive " [ref=e120] [cursor=pointer]:
+        - /url: html_responsive.asp
+        - text: HTML Responsive
+        - generic: 
+      - link "HTML Computercode " [ref=e121] [cursor=pointer]:
+        - /url: html_computercode_elements.asp
+        - text: HTML Computercode
+        - generic: 
+      - link "HTML Semantics " [ref=e122] [cursor=pointer]:
+        - /url: html5_semantic_elements.asp
+        - text: HTML Semantics
+        - generic: 
+      - link "HTML Style Guide" [ref=e123] [cursor=pointer]:
+        - /url: html5_syntax.asp
+      - link "HTML Entities " [ref=e124] [cursor=pointer]:
+        - /url: html_entities.asp
+        - text: HTML Entities
+        - generic: 
+      - link "HTML Symbols" [ref=e125] [cursor=pointer]:
+        - /url: html_symbols.asp
+      - link "HTML Emojis" [ref=e126] [cursor=pointer]:
+        - /url: html_emojis.asp
+      - link "HTML Charsets" [ref=e127] [cursor=pointer]:
+        - /url: html_charset.asp
+      - link "HTML URL Encode" [ref=e128] [cursor=pointer]:
+        - /url: html_urlencode.asp
+      - link "HTML vs. XHTML" [ref=e129] [cursor=pointer]:
+        - /url: html_xhtml.asp
+      - heading "HTML Forms" [level=2] [ref=e130]
+      - link "HTML Forms " [ref=e131] [cursor=pointer]:
+        - /url: html_forms.asp
+        - text: HTML Forms
+        - generic: 
+      - link "HTML Form Attributes" [ref=e132] [cursor=pointer]:
+        - /url: html_forms_attributes.asp
+      - link "HTML Form Elements " [ref=e133] [cursor=pointer]:
+        - /url: html_form_elements.asp
+        - text: HTML Form Elements
+        - generic: 
+      - link "HTML Input Types " [ref=e134] [cursor=pointer]:
+        - /url: html_form_input_types.asp
+        - text: HTML Input Types
+        - generic: 
+      - link "HTML Input Attributes" [ref=e135] [cursor=pointer]:
+        - /url: html_form_attributes.asp
+      - link "Input Form Attributes" [ref=e136] [cursor=pointer]:
+        - /url: html_form_attributes_form.asp
+      - heading "HTML Graphics" [level=2] [ref=e137]
+      - link "HTML Canvas " [ref=e138] [cursor=pointer]:
+        - /url: html5_canvas.asp
+        - text: HTML Canvas
+        - generic: 
+      - link "HTML SVG " [ref=e139] [cursor=pointer]:
+        - /url: html5_svg.asp
+        - text: HTML SVG
+        - generic: 
+      - heading "HTML Media" [level=2] [ref=e140]
+      - link "HTML Media" [ref=e141] [cursor=pointer]:
+        - /url: html_media.asp
+      - link "HTML Video " [ref=e142] [cursor=pointer]:
+        - /url: html5_video.asp
+        - text: HTML Video
+        - generic: 
+      - link "HTML Audio " [ref=e143] [cursor=pointer]:
+        - /url: html5_audio.asp
+        - text: HTML Audio
+        - generic: 
+      - link "HTML Plug-ins" [ref=e144] [cursor=pointer]:
+        - /url: html_object.asp
+      - link "HTML YouTube" [ref=e145] [cursor=pointer]:
+        - /url: html_youtube.asp
+      - heading "HTML APIs" [level=2] [ref=e146]
+      - link "HTML Web APIs" [ref=e147] [cursor=pointer]:
+        - /url: html5_api_whatis.asp
+      - link "HTML Geolocation" [ref=e148] [cursor=pointer]:
+        - /url: html5_geolocation.asp
+      - link "HTML Drag and Drop" [ref=e149] [cursor=pointer]:
+        - /url: html5_draganddrop.asp
+      - link "HTML Web Storage" [ref=e150] [cursor=pointer]:
+        - /url: html5_webstorage.asp
+      - link "HTML Web Workers" [ref=e151] [cursor=pointer]:
+        - /url: html5_webworkers.asp
+      - link "HTML SSE" [ref=e152] [cursor=pointer]:
+        - /url: html5_serversentevents.asp
+      - heading "HTML Examples" [level=2] [ref=e153]
+      - link "HTML Examples" [ref=e154] [cursor=pointer]:
+        - /url: html_examples.asp
+      - link "HTML Editor" [ref=e155] [cursor=pointer]:
+        - /url: html_editor.asp
+      - link "HTML Quiz" [ref=e156] [cursor=pointer]:
+        - /url: html_quiz.asp
+      - link "HTML Exercises" [ref=e157] [cursor=pointer]:
+        - /url: html_exercises.asp
+      - link "HTML Challenges" [ref=e158] [cursor=pointer]:
+        - /url: html_challenges.asp
+      - link "HTML Website" [ref=e159] [cursor=pointer]:
+        - /url: html_website.asp
+      - link "HTML Syllabus" [ref=e160] [cursor=pointer]:
+        - /url: html_syllabus.asp
+      - link "HTML Study Plan" [ref=e161] [cursor=pointer]:
+        - /url: html_study_plan.asp
+      - link "HTML Interview Prep" [ref=e162] [cursor=pointer]:
+        - /url: html_interview_prep.asp
+      - link "HTML Bootcamp" [ref=e163] [cursor=pointer]:
+        - /url: html_bootcamp.asp
+      - link "HTML Certificate" [ref=e164] [cursor=pointer]:
+        - /url: html_exam.asp
+      - link "HTML Summary" [ref=e165] [cursor=pointer]:
+        - /url: html_summary.asp
+      - link "HTML Accessibility" [ref=e166] [cursor=pointer]:
+        - /url: html_accessibility.asp
+      - heading "HTML References" [level=2] [ref=e167]
+      - link "HTML Tag List" [ref=e168] [cursor=pointer]:
+        - /url: /tags/default.asp
+      - link "HTML Attributes" [ref=e169] [cursor=pointer]:
+        - /url: /tags/ref_attributes.asp
+      - link "HTML Global Attributes" [ref=e170] [cursor=pointer]:
+        - /url: /tags/ref_standardattributes.asp
+      - link "HTML Browser Support" [ref=e171] [cursor=pointer]:
+        - /url: /tags/ref_html_browsersupport.asp
+      - link "HTML Events" [ref=e172] [cursor=pointer]:
+        - /url: /tags/ref_eventattributes.asp
+      - link "HTML Colors" [ref=e173] [cursor=pointer]:
+        - /url: /tags/ref_colornames.asp
+      - link "HTML Canvas" [ref=e174] [cursor=pointer]:
+        - /url: /tags/ref_canvas.asp
+      - link "HTML Audio/Video" [ref=e175] [cursor=pointer]:
+        - /url: /tags/ref_av_dom.asp
+      - link "HTML Doctypes" [ref=e176] [cursor=pointer]:
+        - /url: /tags/ref_html_dtd.asp
+      - link "HTML Character Sets" [ref=e177] [cursor=pointer]:
+        - /url: /tags/ref_charactersets.asp
+      - link "HTML URL Encode" [ref=e178] [cursor=pointer]:
+        - /url: /tags/ref_urlencode.asp
+      - link "HTML Lang Codes" [ref=e179] [cursor=pointer]:
+        - /url: /tags/ref_language_codes.asp
+      - link "HTTP Messages" [ref=e180] [cursor=pointer]:
+        - /url: /tags/ref_httpmessages.asp
+      - link "HTTP Methods" [ref=e181] [cursor=pointer]:
+        - /url: /tags/ref_httpmethods.asp
+      - link "PX to EM Converter" [ref=e182] [cursor=pointer]:
+        - /url: /tags/ref_pxtoemconversion.asp
+      - link "Keyboard Shortcuts" [ref=e183] [cursor=pointer]:
+        - /url: /tags/ref_keyboardshortcuts.asp
+    - generic [ref=e185]:
+      - generic [ref=e186]:
+        - iframe [ref=e190]:
+          - link [ref=f25e2] [cursor=pointer]:
+            - /url: https://www.actirise.com/
+            - img [ref=f25e3]
+        - heading "HTML Tutorial" [level=1] [ref=e191]:
+          - generic "Click to add bookmark" [ref=e192] [cursor=pointer]
+          - text: HTML Tutorial
+        - generic [ref=e195]:
+          - link "❮ Home" [ref=e196] [cursor=pointer]:
+            - /url: /default.asp
+          - link "Next ❯" [ref=e197] [cursor=pointer]:
+            - /url: html_intro.asp
+        - separator [ref=e198]
+        - heading "Learn HTML" [level=2] [ref=e199]
+        - paragraph [ref=e200]: HTML is the standard markup language for Web pages.
+        - paragraph [ref=e201]: With HTML you can create your own Website.
+        - paragraph [ref=e202]: HTML is easy to learn - You will enjoy it!
+        - generic [ref=e204]:
+          - generic [ref=e205]:
+            - heading "HTML Tutorial" [level=2] [ref=e206]
+            - paragraph [ref=e207]:
+              - text: Study our HTML Tutorial for free,
+              - text: no registration needed.
+            - link "Learn HTML Now »" [ref=e208] [cursor=pointer]:
+              - /url: html_intro.asp
+          - generic [ref=e209]: OR
+          - generic [ref=e210]:
+            - heading "HTML Certificate" [level=2] [ref=e211]
+            - paragraph [ref=e212]:
+              - text: Upgrade your learning with our
+              - text: interactive HTML Course and Get Certified.
+            - link "Get Certified" [ref=e213] [cursor=pointer]:
+              - /url: https://campus.w3schools.com/collections/course-catalog/products/html-course
+              - img [ref=e214]
+              - text: Get Certified
+        - generic [ref=e218]:
+          - link "🏁" [ref=e222] [cursor=pointer]:
+            - /url: https://profile.w3schools.com/signup
+          - paragraph [ref=e223]:
+            - strong [ref=e224]: "Tip:"
+            - link "Sign in" [ref=e225] [cursor=pointer]:
+              - /url: https://profile.w3schools.com/signup
+            - text: to track your progress.
+        - separator [ref=e226]
+        - heading "Learning by Examples" [level=2] [ref=e227]
+        - paragraph [ref=e228]: "With our \"Try it Yourself\" editor, you can edit the HTML code and view the result in the browser:"
+        - generic [ref=e229]:
+          - heading "Example" [level=3] [ref=e230]
+          - generic [ref=e231]:
+            - text: <!DOCTYPE html>
+            - generic [ref=e232]: <html>
+            - generic [ref=e233]: <head>
+            - generic [ref=e234]: <title>
+            - text: Page Title
+            - generic [ref=e235]: </title>
+            - generic [ref=e236]: </head>
+            - generic [ref=e237]: <body>
+            - generic [ref=e238]: <h1>
+            - text: This is a Heading
+            - generic [ref=e239]: </h1>
+            - generic [ref=e240]: <p>
+            - text: This is a paragraph.
+            - generic [ref=e241]: </p>
+            - generic [ref=e242]: </body>
+            - generic [ref=e243]: </html>
+          - link "Try it Yourself »" [ref=e244] [cursor=pointer]:
+            - /url: tryit.asp?filename=tryhtml_default
+        - paragraph [ref=e245]:
+          - strong [ref=e246]: Click on the "Try it Yourself" button to see how it works.
+        - separator [ref=e247]
+        - heading "HTML Examples" [level=2] [ref=e248]
+        - paragraph [ref=e249]: This tutorial supplements all explanations with clarifying examples.
+        - paragraph [ref=e250]:
+          - link "See all HTML Examples" [ref=e251] [cursor=pointer]:
+            - /url: html_examples.asp
+        - separator [ref=e252]
+        - paragraph [ref=e255]:
+          - link "REMOVE ADS" [ref=e256] [cursor=pointer]:
+            - /url: https://order.w3schools.com/plans
+        - separator [ref=e257]
+        - heading "HTML Exercises" [level=2] [ref=e258]
+        - paragraph [ref=e259]: Many chapters in this tutorial end with an exercise where you can check your level of knowledge.
+        - generic [ref=e260]:
+          - heading "Exercise ?" [level=2] [ref=e261]:
+            - text: Exercise
+            - generic [ref=e263] [cursor=pointer]: "?"
+          - paragraph [ref=e264]: What is a correct syntax for an HTML hyperlink?
+          - generic [ref=e265]:
+            - generic [ref=e266] [cursor=pointer]:
+              - radio "<a href='/home.htm'>Visit W3Schools.com!</a>" [ref=e267]
+              - code [ref=e269]: <a href='/home.htm'>Visit W3Schools.com!</a>
+            - generic [ref=e270] [cursor=pointer]:
+              - radio "<link href='/home.htm'>Visit W3Schools.com!</link>" [ref=e271]
+              - code [ref=e273]: <link href='/home.htm'>Visit W3Schools.com!</link>
+            - generic [ref=e274] [cursor=pointer]:
+              - radio "<alink href='/home.htm'>Visit W3Schools.com!</alink>" [ref=e275]
+              - code [ref=e277]: <alink href='/home.htm'>Visit W3Schools.com!</alink>
+            - button "Submit Answer »" [ref=e278] [cursor=pointer]
+        - paragraph [ref=e279]:
+          - link "See all HTML Exercises" [ref=e280] [cursor=pointer]:
+            - /url: html_exercises.asp
+        - separator [ref=e281]
+        - heading "HTML Quiz Test" [level=2] [ref=e282]
+        - paragraph [ref=e283]: Test your HTML skills with our HTML Quiz!
+        - paragraph [ref=e284]:
+          - link "Start HTML Quiz!" [ref=e285] [cursor=pointer]:
+            - /url: html_quiz.asp
+        - separator [ref=e286]
+        - generic [ref=e287]:
+          - heading "Track Your Progress" [level=2] [ref=e288]
+          - generic [ref=e289]:
+            - generic [ref=e290]:
+              - heading "Create a W3Schools account and get access to more features and learning materials:" [level=6] [ref=e291]
+              - list [ref=e292]:
+                - listitem [ref=e293]:
+                  - img "Checkmark" [ref=e294]
+                  - text: View your completed tutorials, exercises, and quizzes
+                - listitem [ref=e295]:
+                  - img "Checkmark" [ref=e296]
+                  - text: Keep an eye on your progress and daily streaks
+                - listitem [ref=e297]:
+                  - img "Checkmark" [ref=e298]
+                  - text: Join the leaderboard and compete with others
+                - listitem [ref=e299]:
+                  - img "Checkmark" [ref=e300]
+                  - text: Get your own avatar and unlock new skins
+                - listitem [ref=e301]:
+                  - img "Checkmark" [ref=e302]
+                  - text: Create your own personal website
+              - paragraph [ref=e303]:
+                - link "Sign Up »" [ref=e304] [cursor=pointer]:
+                  - /url: https://profile.w3schools.com/sign-up?redirect_url=https%3A%2F%2Fwww.w3schools.com%2Fhtml%2Fdefault.asp
+            - generic "Track your progress with a W3Schools account" [ref=e305]
+          - generic [ref=e306]:
+            - heading "Note" [level=3] [ref=e307]
+            - paragraph [ref=e308]: This is an optional feature. You can study at W3Schools without creating an account.
+          - separator [ref=e309]
+        - heading "HTML References" [level=2] [ref=e310]
+        - paragraph [ref=e311]: "At W3Schools you will find complete references about HTML elements, attributes, events, color names, entities, character-sets, URL encoding, language codes, HTTP messages, browser support, and more:"
+        - generic [ref=e312]:
+          - link "HTML Elements" [ref=e314] [cursor=pointer]:
+            - /url: /tags/default.asp
+          - link "Browser Support" [ref=e316] [cursor=pointer]:
+            - /url: /tags/ref_html_browsersupport.asp
+          - link "Attributes" [ref=e318] [cursor=pointer]:
+            - /url: /tags/ref_attributes.asp
+          - link "Global Attributes" [ref=e320] [cursor=pointer]:
+            - /url: /tags/ref_standardattributes.asp
+          - link "Event Attributes" [ref=e322] [cursor=pointer]:
+            - /url: /tags/ref_eventattributes.asp
+          - link "Color Names" [ref=e324] [cursor=pointer]:
+            - /url: /tags/ref_colornames.asp
+          - link "Canvas" [ref=e326] [cursor=pointer]:
+            - /url: /tags/ref_canvas.asp
+          - link "Audio/Video DOM" [ref=e328] [cursor=pointer]:
+            - /url: /tags/ref_av_dom.asp
+          - link "Character Sets" [ref=e330] [cursor=pointer]:
+            - /url: /tags/ref_charactersets.asp
+          - link "URL Encoding" [ref=e332] [cursor=pointer]:
+            - /url: /tags/ref_urlencode.asp
+          - link "Language Codes" [ref=e334] [cursor=pointer]:
+            - /url: /tags/ref_language_codes.asp
+          - link "Country Codes" [ref=e336] [cursor=pointer]:
+            - /url: /tags/ref_country_codes.asp
+          - link "HTTP Messages" [ref=e338] [cursor=pointer]:
+            - /url: /tags/ref_httpmessages.asp
+          - link "Px to Em Converter" [ref=e340] [cursor=pointer]:
+            - /url: /tags/ref_pxtoemconversion.asp
+          - link "Keyboard Shortcuts" [ref=e342] [cursor=pointer]:
+            - /url: /tags/ref_keyboardshortcuts.asp
+        - generic [ref=e343]:
+          - heading "Kickstart your career" [level=2] [ref=e344]
+          - paragraph [ref=e345]: Get certified by completing the HTML course
+          - link "Get certified" [ref=e346] [cursor=pointer]:
+            - /url: https://campus.w3schools.com/collections/course-catalog/products/html-course?utm_source=classic&utm_medium=tutorials&utm_campaign=first-page-ad
+          - img [ref=e347]
+          - img [ref=e350]:
+            - generic [ref=e352]: w
+            - generic [ref=e353]: "3"
+            - generic [ref=e354]: s
+            - generic [ref=e355]: c
+            - generic [ref=e356]: h
+            - generic [ref=e357]: o
+            - generic [ref=e358]: o
+            - generic [ref=e359]: l
+            - generic [ref=e360]: s
+            - generic [ref=e361]: C
+            - generic [ref=e362]: E
+            - generic [ref=e363]: R
+            - generic [ref=e364]: T
+            - generic [ref=e365]: I
+            - generic [ref=e366]: F
+            - generic [ref=e367]: I
+            - generic [ref=e368]: E
+            - generic [ref=e369]: D
+            - generic [ref=e370]: .
+            - generic [ref=e371]: "2"
+            - generic [ref=e372]: "0"
+            - generic [ref=e373]: "2"
+            - generic [ref=e374]: "6"
+        - separator [ref=e377]
+        - generic [ref=e378]:
+          - 'heading "Video: HTML for Beginners" [level=2] [ref=e379]'
+          - link "Tutorial on YouTube Tutorial on YouTube" [ref=e380] [cursor=pointer]:
+            - /url: https://youtu.be/BzYMFd-lQL4
+            - generic [ref=e381]:
+              - generic:
+                - generic:
+                  - img "Tutorial on YouTube"
+              - generic:
+                - img "Tutorial on YouTube"
+        - separator [ref=e382]
+        - generic [ref=e383]:
+          - link "❮ Home" [ref=e384] [cursor=pointer]:
+            - /url: /default.asp
+          - link "Next ❯" [ref=e385] [cursor=pointer]:
+            - /url: html_intro.asp
+        - link "Sign in to track your progress" [ref=e388] [cursor=pointer]:
+          - /url: https://profile.w3schools.com/log-in?redirect_url=https%3A%2F%2Fpathfinder.w3schools.com&origin=https%3A%2F%2Fwww.w3schools.com%2Fhtml%2Fdefault.asp
+          - text: Sign in to track progress
+      - generic [ref=e389]:
+        - link "Get Certified Offer" [ref=e391] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/products/w3schools-full-access-course
+          - img "Get Certified Offer" [ref=e393]
+        - generic [ref=e394]:
+          - heading "COLOR PICKER" [level=4] [ref=e395]:
+            - link "COLOR PICKER" [ref=e396] [cursor=pointer]:
+              - /url: /colors/colors_picker.asp
+          - link "colorpicker" [ref=e397] [cursor=pointer]:
+            - /url: /colors/colors_picker.asp
+            - img "colorpicker" [ref=e399]
+        - generic [ref=e401]:
+          - link "" [ref=e402] [cursor=pointer]:
+            - /url: https://www.youtube.com/@w3schools
+            - generic [ref=e403]: 
+          - link "" [ref=e404] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/w3schools.com/
+            - generic [ref=e405]: 
+          - link "" [ref=e406] [cursor=pointer]:
+            - /url: https://discord.com/invite/w3schools
+            - generic [ref=e407]: 
+          - link "" [ref=e408] [cursor=pointer]:
+            - /url: https://www.facebook.com/w3schoolscom/
+            - generic [ref=e409]: 
+          - link "" [ref=e410] [cursor=pointer]:
+            - /url: https://www.instagram.com/w3schools.com_official/
+            - generic [ref=e411]: 
+          - link "" [ref=e412] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@w3schools.com
+            - generic [ref=e413]: 
+        - generic [ref=e415]:
+          - paragraph [ref=e416]:
+            - link "REMOVE ADS" [ref=e417] [cursor=pointer]:
+              - /url: https://order.w3schools.com/plans
+          - iframe [ref=e420]:
+            - generic [active] [ref=f10e1]:
+              - generic:
+                - img "Python - Get Started - W3Schools.com" [ref=f10e5]
+                - img [ref=f10e9]
+          - iframe [ref=e423]:
+            - link [ref=f24e2] [cursor=pointer]:
+              - /url: https://www.actirise.com/
+              - img [ref=f24e3]
+  - generic [ref=e427]:
+    - generic [ref=e428]:
+      - link "W3Schools.com" [ref=e430] [cursor=pointer]:
+        - /url: //www.w3schools.com
+        - generic [ref=e431]: 
+      - link "PLUS" [ref=e433] [cursor=pointer]:
+        - /url: https://order.w3schools.com/plans
+      - link "SPACES" [ref=e435] [cursor=pointer]:
+        - /url: /spaces/index.php
+      - link "GET CERTIFIED" [ref=e437] [cursor=pointer]:
+        - /url: https://campus.w3schools.com/collections/certifications
+      - link "FOR TEACHERS" [ref=e439] [cursor=pointer]:
+        - /url: /academy/index.php
+      - link "BOOTCAMPS" [ref=e441] [cursor=pointer]:
+        - /url: /bootcamp/index.php
+      - link "CONTACT US" [ref=e443] [cursor=pointer]:
+        - /url: javascript:void(0);
+    - generic [ref=e444]:
+      - generic [ref=e445]:
+        - heading "Top Tutorials" [level=5] [ref=e446]
+        - link "HTML Tutorial" [ref=e447] [cursor=pointer]:
+          - /url: /html/default.asp
+        - link "CSS Tutorial" [ref=e448] [cursor=pointer]:
+          - /url: /css/default.asp
+        - link "JavaScript Tutorial" [ref=e449] [cursor=pointer]:
+          - /url: /js/default.asp
+        - link "How To Tutorial" [ref=e450] [cursor=pointer]:
+          - /url: /howto/default.asp
+        - link "SQL Tutorial" [ref=e451] [cursor=pointer]:
+          - /url: /sql/default.asp
+        - link "Python Tutorial" [ref=e452] [cursor=pointer]:
+          - /url: /python/default.asp
+        - link "W3.CSS Tutorial" [ref=e453] [cursor=pointer]:
+          - /url: /w3css/default.asp
+        - link "Bootstrap Tutorial" [ref=e454] [cursor=pointer]:
+          - /url: /bootstrap/bootstrap_ver.asp
+        - link "PHP Tutorial" [ref=e455] [cursor=pointer]:
+          - /url: /php/default.asp
+        - link "Java Tutorial" [ref=e456] [cursor=pointer]:
+          - /url: /java/default.asp
+        - link "C++ Tutorial" [ref=e457] [cursor=pointer]:
+          - /url: /cpp/default.asp
+        - link "jQuery Tutorial" [ref=e458] [cursor=pointer]:
+          - /url: /jquery/default.asp
+      - generic [ref=e459]:
+        - heading "Top References" [level=5] [ref=e460]
+        - link "HTML Reference" [ref=e461] [cursor=pointer]:
+          - /url: /tags/default.asp
+        - link "CSS Reference" [ref=e462] [cursor=pointer]:
+          - /url: /cssref/index.php
+        - link "JavaScript Reference" [ref=e463] [cursor=pointer]:
+          - /url: /jsref/default.asp
+        - link "SQL Reference" [ref=e464] [cursor=pointer]:
+          - /url: /sql/sql_ref_keywords.asp
+        - link "Python Reference" [ref=e465] [cursor=pointer]:
+          - /url: /python/python_reference.asp
+        - link "W3.CSS Reference" [ref=e466] [cursor=pointer]:
+          - /url: /w3css/w3css_references.asp
+        - link "Bootstrap Reference" [ref=e467] [cursor=pointer]:
+          - /url: /bootstrap/bootstrap_ref_all_classes.asp
+        - link "PHP Reference" [ref=e468] [cursor=pointer]:
+          - /url: /php/php_ref_overview.asp
+        - link "HTML Colors" [ref=e469] [cursor=pointer]:
+          - /url: /colors/colors_names.asp
+        - link "Java Reference" [ref=e470] [cursor=pointer]:
+          - /url: /java/java_ref_keywords.asp
+        - link "AngularJS Reference" [ref=e471] [cursor=pointer]:
+          - /url: /angularjs/angularjs_ref_directives.asp
+        - link "jQuery Reference" [ref=e472] [cursor=pointer]:
+          - /url: /jquery/jquery_ref_overview.asp
+      - generic [ref=e473]:
+        - heading "Top Examples" [level=5] [ref=e474]
+        - link "HTML Examples" [ref=e475] [cursor=pointer]:
+          - /url: /html/html_examples.asp
+        - link "CSS Examples" [ref=e476] [cursor=pointer]:
+          - /url: /css/css_examples.asp
+        - link "JavaScript Examples" [ref=e477] [cursor=pointer]:
+          - /url: /js/js_examples.asp
+        - link "How To Examples" [ref=e478] [cursor=pointer]:
+          - /url: /howto/default.asp
+        - link "SQL Examples" [ref=e479] [cursor=pointer]:
+          - /url: /sql/sql_examples.asp
+        - link "Python Examples" [ref=e480] [cursor=pointer]:
+          - /url: /python/python_examples.asp
+        - link "W3.CSS Examples" [ref=e481] [cursor=pointer]:
+          - /url: /w3css/w3css_examples.asp
+        - link "Bootstrap Examples" [ref=e482] [cursor=pointer]:
+          - /url: /bootstrap/bootstrap_examples.asp
+        - link "PHP Examples" [ref=e483] [cursor=pointer]:
+          - /url: /php/php_examples.asp
+        - link "Java Examples" [ref=e484] [cursor=pointer]:
+          - /url: /java/java_examples.asp
+        - link "XML Examples" [ref=e485] [cursor=pointer]:
+          - /url: /xml/xml_examples.asp
+        - link "jQuery Examples" [ref=e486] [cursor=pointer]:
+          - /url: /jquery/jquery_examples.asp
+      - generic [ref=e487]:
+        - link "Get Certified" [ref=e488] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/course-catalog
+          - heading "Get Certified" [level=5] [ref=e489]
+        - link "HTML Certificate" [ref=e490] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/html-certificate
+        - link "CSS Certificate" [ref=e491] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/css-certificate
+        - link "JavaScript Certificate" [ref=e492] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/javascript-certificate
+        - link "Front End Certificate" [ref=e493] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/front-end-certificate
+        - link "SQL Certificate" [ref=e494] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/sql-certificate
+        - link "Python Certificate" [ref=e495] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/python-certificate
+        - link "PHP Certificate" [ref=e496] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/php-certificate
+        - link "jQuery Certificate" [ref=e497] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/jquery-certificate
+        - link "Java Certificate" [ref=e498] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/java-certificate
+        - link "C++ Certificate" [ref=e499] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/c-certificate
+        - link "C# Certificate" [ref=e500] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/c-certificate-1
+        - link "XML Certificate" [ref=e501] [cursor=pointer]:
+          - /url: https://campus.w3schools.com/collections/certifications/products/xml-certificate
+    - generic [ref=e502]:
+      - link "" [ref=e503] [cursor=pointer]:
+        - /url: https://www.youtube.com/@w3schools
+        - generic [ref=e504]: 
+      - link "" [ref=e505] [cursor=pointer]:
+        - /url: https://www.linkedin.com/company/w3schools.com/
+        - generic [ref=e506]: 
+      - link "" [ref=e507] [cursor=pointer]:
+        - /url: https://discord.com/invite/w3schools
+        - generic [ref=e508]: 
+      - link "" [ref=e509] [cursor=pointer]:
+        - /url: https://www.facebook.com/w3schoolscom/
+        - generic [ref=e510]: 
+      - link "" [ref=e511] [cursor=pointer]:
+        - /url: https://www.instagram.com/w3schools.com_official/
+        - generic [ref=e512]: 
+      - link "FORUM" [ref=e513] [cursor=pointer]:
+        - /url: /forum/index.php
+      - link "ABOUT" [ref=e514] [cursor=pointer]:
+        - /url: /about/default.asp
+      - link "ACADEMY" [ref=e515] [cursor=pointer]:
+        - /url: /academy/index.php
+    - generic [ref=e516]:
+      - text: W3Schools is optimized for learning and training. Examples might be simplified to improve reading and learning. Tutorials, references, and examples are constantly reviewed to avoid errors, but we cannot warrant full correctness of all content. While using W3Schools, you agree to have read and accepted our
+      - link "terms of use" [ref=e517] [cursor=pointer]:
+        - /url: /about/about_copyright.asp
+      - text: ", cookies and"
+      - link "privacy policy" [ref=e518] [cursor=pointer]:
+        - /url: /about/about_privacy.asp
+      - text: .
+      - link "Copyright 1999-2026" [ref=e519] [cursor=pointer]:
+        - /url: /about/about_copyright.asp
+      - text: by Refsnes Data. All Rights Reserved.
+      - link "W3Schools is Powered by W3.CSS" [ref=e520] [cursor=pointer]:
+        - /url: //www.w3schools.com/w3css/default.asp
+      - text: .
+  - text: "-->"
+```

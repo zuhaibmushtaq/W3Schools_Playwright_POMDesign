@@ -19,6 +19,16 @@ export class HomePage {
     this.menuBootstrap = page.getByRole('link', { name: 'BOOTSTRAP', exact: true }).first();
     this.menuPandas = page.getByRole('link', { name: 'PANDAS', exact: true }).first();
     this.menuRust = page.getByRole('link', { name: 'RUST', exact: true }).first();
+    this.MainSearch = page.locator('#search2', {exact: true});
+    this.MainSearchButton = page.locator('#learntocode_searchbtn', {exact: true});
+
+    //HTML Page
+
+    this.leftPanel_Home = page.getByRole('link', {name: 'HTML HOME', exact: true});
+    this.leftPanel_Editors = page.getByRole('link', {name: 'HTML Editors', exact: true});
+    this.leftPanel_Basic = page.locator('//*[@id="leftmenuinnerinner"]/a[4]');
+    this.leftPanel_HTMLCodeChallenge = page.getByRole('link', {name: 'Code Challenge', exact: true});
+    
   }
 
   // ── Navigation ────────────────────────────────────────────────────────────
@@ -94,5 +104,30 @@ export class HomePage {
     ]);
     await newTab.waitForLoadState();
     return newTab;
+  }
+
+  //------------------Main Search-------------------------------------------------------
+  async Main_Search(){
+
+    await this.MainSearch.fill('AWS');
+    await this.MainSearchButton.click();
+    await expect(this.page).toHaveTitle(/AWS/);
+  }
+
+  //--------------------------HTML Page----------------------------------------------------
+
+  async HTMLPage(){
+    await this.clickMenuHTML();
+    await this.leftPanel_Home.click();
+    await expect(this.page).toHaveURL(/default/);
+
+    await this.leftPanel_Editors.click();
+    await expect(this.page).toHaveURL(/html_editors/);
+
+    await this.leftPanel_Basic.click();
+    await expect(this.page).toHaveURL(/html_basic/);
+
+    await this.leftPanel_HTMLCodeChallenge.click();
+    await expect(this.page).toHaveURL(/html_challenges_basic/);
   }
 }

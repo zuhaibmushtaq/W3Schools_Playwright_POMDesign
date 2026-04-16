@@ -54,8 +54,17 @@ test.describe('W3Schools Homepage Tests', () => {
 
   test('Test TopMenu-SignInButton', async ({ page }) => {
     const newTab = await homePage.clickSignIn();
-    await newTab.locator('#identifierId').fill(process.env.USERNAME);
+    const loginUser = process.env.TEST_USERNAME || process.env.USERNAME;
+    await newTab.locator('#identifierId').fill(loginUser);
     await newTab.getByRole('button', { name: 'Next' }).click();
     // This is working fine. No need to follow from here.
+  });
+
+  test('Main Search', async ({page}) => {
+    await homePage.Main_Search();
+  });
+
+  test('HTML Page Left Panel Operations', async({page}) => {
+    await homePage.HTMLPage();
   });
 });
